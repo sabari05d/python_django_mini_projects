@@ -29,7 +29,7 @@ DEBUG = True
 
 # ALLOWED_HOSTS = []
 
-ALLOWED_HOSTS = ['your-app-name.onrender.com']
+ALLOWED_HOSTS = ['python-django-mini-projects.onrender.com']
 
 # Static files
 STATIC_URL = '/static/'
